@@ -1,0 +1,14 @@
+fastapi==0.115.8
+uvicorn[standard]==0.30.6
+pydantic==2.10.6
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+sqlalchemy[asyncio]==2.0.38
+asyncpg==0.30.0
+
+python-socketio==5.12.1
+
+httpx==0.28.1
+orjson==3.10.15
+openai==1.51.0
